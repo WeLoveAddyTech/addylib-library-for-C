@@ -1,0 +1,1 @@
+# adamlib-library-for-C
